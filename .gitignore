@@ -1,0 +1,15 @@
+node_modules/
+dist/
+data/*
+!data/.gitkeep
+test-results/
+playwright-report/
+*.log
+.env
+.venv/
+__pycache__/
+*.pyc
+tests/.ui-bundle.mjs
+账号.txt
+
+tests/.ui-bundle.css
